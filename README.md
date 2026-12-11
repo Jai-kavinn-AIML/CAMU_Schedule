@@ -31,7 +31,7 @@ Add a header/footer displaying copyright information.
 Publish the website in the LocalHost.
 
 ## PROGRAM :
----
+```
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -119,7 +119,7 @@ Publish the website in the LocalHost.
 
 </body>
 </html>
----
+```
 ## OUTPUT:
 <img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/fa0c9fe9-7945-4321-be17-61e0a7ab286a" />
 
